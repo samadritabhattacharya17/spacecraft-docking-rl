@@ -1,0 +1,9 @@
+*.asv
+*.mat
+__pycache__/
+*.pyc
+build/
+install/
+log/
+.vscode/
+*.slx.orig
